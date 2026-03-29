@@ -5,7 +5,6 @@ import { motion, AnimatePresence } from 'framer-motion'
 import AdminTable from '@/components/AdminTable'
 import type { AdminSignupRow } from '@/lib/types'
 
-export const metadata = undefined // client component — use Head for noindex
 
 export default function AdminPage() {
   const [password, setPassword] = useState('')
