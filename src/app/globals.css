@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: var(--font-dm-sans), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white text-advantage-black;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  .stripe-bg {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 20px,
+      rgba(240, 180, 41, 0.055) 20px,
+      rgba(240, 180, 41, 0.055) 40px
+    );
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-stone-200 bg-white px-4 py-3 text-sm text-advantage-black
+      placeholder:text-stone-400
+      focus:border-advantage-yellow focus:outline-none focus:ring-2 focus:ring-advantage-yellow/20
+      transition-all duration-150;
+  }
+
+  .input-field-error {
+    @apply border-red-400 focus:border-red-400 focus:ring-red-200;
+  }
+
+  .label {
+    @apply block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-1.5;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
